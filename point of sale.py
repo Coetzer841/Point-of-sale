@@ -3,10 +3,7 @@ items = []
 
 
 def voeg_item_by():
-    """
-    Hierdie funksie vra die gebruiker om 'n produk naam en prys.
-    Dit voeg die item as 'n tuple (naam, prys) by die 'items' lys.
-    """
+    
     naam = input("Voer produk naam in: ")
     while True:
         try:
@@ -19,10 +16,7 @@ def voeg_item_by():
 
 
 def vertoon_items():
-    """
-    Hierdie funksie vertoon al die items in die 'items' lys saam met hul pryse.
-    Dit bereken en wys ook die totaal van al die pryse.
-    """
+   
     if len(items) == 0:
         print("Daar is geen items om te vertoon nie.\n")
         return
@@ -36,18 +30,13 @@ def vertoon_items():
 
 
 def vee_items_uit():
-    """
-    Hierdie funksie leeg die 'items' lys.
-    """
+    
     items.clear()
     print("Al die items is verwyder.\n")
 
 
 def pos_program():
-    """
-    Hierdie hoof funksie bevat die 'sentinel loop'.
-    Die loop sal voortgaan totdat die gebruiker besluit om die program te verlaat.
-    """
+    
     while True:
         print("Kies 'n opsie:")
         print("1 - Voeg item by")
